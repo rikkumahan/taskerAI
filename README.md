@@ -2,6 +2,8 @@
 
 Tasker is a production-grade backend and React dashboard built to sync unstructured corporate emails and transform them into a searchable, relational knowledge graph.
 
+![Tasker AI Dashboard](assets/dashboard.png)
+
 By running community detection and dual-mode GraphRAG, the system answers complex user questions about internal projects, contacts, and tasks, complete with inline citations linking back to original email threads.
 
 ## Technical Architecture
