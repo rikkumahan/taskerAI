@@ -1,3 +1,5 @@
+> **Note:** the main, actively developed version of this project is [Tasker](https://github.com/rikkumahan/Tasker) ([live demo](https://tasker-kappa-flame.vercel.app)). This repo is related earlier work.
+
 # Tasker: Corporate Email GraphRAG Engine
 
 Tasker is a production-grade backend and React dashboard built to sync unstructured corporate emails and transform them into a searchable, relational knowledge graph.
